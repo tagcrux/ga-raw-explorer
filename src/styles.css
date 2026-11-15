@@ -57,6 +57,13 @@ input, select {
   font-family: Roboto, Arial, sans-serif; font-weight: 500; font-size: 15px;
 }
 .google-btn:hover:not(:disabled) { background: #f8faff; border-color: #747775; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.github-btn {
+  display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px;
+  background: #24292f; color: #fff; border: 1px solid #24292f; border-radius: 4px;
+  font-family: Roboto, Arial, sans-serif; font-weight: 500; font-size: 15px; text-decoration: none;
+}
+.github-btn:hover { background: #32383f; }
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 3rem 0 2rem; }
 .features > div, .data-use { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; }
 .features h3 { margin: 0 0 0.4rem; font-size: 1rem; }
