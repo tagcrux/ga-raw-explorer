@@ -95,7 +95,7 @@ export function Landing({ authReady, error, onSignIn, repoUrl }: Props) {
         <a href={repoUrl} target="_blank" rel="noreferrer">
           Source code
         </a>
-        <span className="muted">© 2026 tagcrux · MIT License</span>
+        <span className="muted">© 2026 TAGCRUX LIMITED · MIT License</span>
       </footer>
     </div>
   );

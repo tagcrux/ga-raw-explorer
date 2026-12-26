@@ -4,6 +4,6 @@
 body { margin: 0; line-height: 1.6; }
 main { max-width: 760px; margin: 2rem auto; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 2rem 2.5rem; }
 h1 { margin-top: 0; } h2 { margin-top: 2rem; font-size: 1.15rem; }
-a { color: var(--primary); } .muted { color: var(--muted); } code { font-size: 0.9em; }
+a { color: var(--primary); } .muted { color: var(--muted); } code { font-size: 0.9em; overflow-wrap: anywhere; }
 nav { max-width: 760px; margin: 1.5rem auto 0; padding: 0 0.5rem; display: flex; gap: 1rem; }
-footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin: 1.5rem 0 2rem; }
+footer { max-width: 46rem; padding: 0 1rem; text-align: center; color: var(--muted); font-size: 0.85rem; margin: 1.5rem auto 2rem; }
